@@ -19,7 +19,7 @@ window.BJ_CONFIG = {
 
   // URL Web App Google Apps Script (lihat README, langkah 2).
   // Kosongkan "" bila belum memakai Google Sheets: nilai hanya tersimpan di HP/komputer murid.
-  apiUrl: "",
+  apiUrl: "https://docs.google.com/spreadsheets/d/1ZZ7dxU0lYy8vCSmoG8Mh2nRs_0tduIq6hFOtMbL0z5Y/edit",
 
   // Jumlah bagian materi yang dibuka (1–5). Bila apiUrl diisi,
   // guru bisa mengubahnya langsung dari halaman Rekap Guru tanpa deploy ulang.
