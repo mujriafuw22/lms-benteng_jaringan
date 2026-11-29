@@ -6,8 +6,8 @@
 window.BJ_CONFIG = {
   namaKarya: "Benteng Jaringan",
   subjudul: "LMS Keamanan Jaringan Kelas XI",
-  sekolah: "SMAN 22 Makassar",
-  guru: "Mujri Afuw, S.Pd",
+  sekolah: "SMAN 18 Makassar",
+  guru: "Sri Mulyani, S.Pd.,Gr",
   mapel: "Informatika · Fase F · TP 2.5",
   tahunAjaran: "Semester Ganjil 2026/2027",
 
